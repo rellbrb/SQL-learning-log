@@ -2,7 +2,8 @@
 
 ## In my own words
 
-<!-- Rell: add a line or two here about what you took from this lesson. -->
+Learned the importance of knowing granularity in tables and how this can affect aggregations. 
+Also did not know there could be multiple 'JOIN' statements
 
 ## 1. INNER JOIN and LEFT JOIN
 
